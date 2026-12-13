@@ -54,6 +54,4 @@ If `Inventory.txt` does not exist, the program loads 57 default products.
 
 Structures, enums, arrays, pointers, function pointers, file handling and dynamic memory (`malloc`, `calloc`, `realloc`, `free`).
 
-## Author
 
-**Eugene P. Clarito**, BSIT-1A
